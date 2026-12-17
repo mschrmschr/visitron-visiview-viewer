@@ -4,6 +4,8 @@ Fast, read-only viewer for data written by **VisiView** on **Visitron spinning-d
 Z, channels and time courses straight from the zip archives (nothing is extracted) or from the unzipped folders, stitch tile
 scans on the fly, align the two cameras of dual-camera images, and export figures and videos. Raw data are never changed.
 
+![The viewer on a brightfield stack](docs/images/screenshot_brightfield.png)
+
 Developed on data of a Visitron spinning disk (Yokogawa CSU-W1 on a Nikon Ti2 stand) running VisiView 6.0. Files of other
 VisiView versions or set-ups may carry other metadata entries.
 

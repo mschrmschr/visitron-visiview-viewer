@@ -54,6 +54,14 @@ you marked a view of it; `(3)` = number of marked views.
 
 ## 3. The window
 
+![Main window with numbered control groups](images/guide_main_window.png)
+
+*The window on a brightfield stack (single plane 4 of 6, 40x, Auto contrast, 50 µm scale bar; sample names replaced).*
+**1** dataset (`zip::folder`), Browse..., Load · **2** tabs Fields / Tile scans / Time, find box, well picker, image list ·
+**3** Mark and crop · **4** Montage and export · **5** Open (Other folder, Copy path, Show file, Folder montage picture) ·
+**6** View · **7** Z and time · **8** Channels · **9** Brightness and contrast · **10** Image enhancement (display only) ·
+**11** status line.
+
 | Where | What |
 |---|---|
 | top | dataset `zip::folder` (unzipped: `root::folder`), Browse..., Load |
@@ -210,6 +218,13 @@ the plate window may then be mirrored.
   beside it lists every frame's file and range. Contrast in the video: **follows each frame** unless the contrast is locked
   (follow hides bleaching: lock it to show it). Tone: **asinh 50** by default, or *as on screen*.
 
+![Save video dialog with numbered options](images/guide_save_video.png)
+
+*Save video dialog (made-up time course of 12 time points).* **1** time points (from / to / every) · **2** Z: one plane, MIP
+of all Z or of a Z range · **3** area: zoomed area or whole image · **4** video size, smooth enlargement · **5** frames per
+second · **6** time stamp · **7** scale bar · **8** contrast: fixed for the whole video or following each frame · **9** clean
+(switch it on in the main window first) · **10** tone: asinh 50 or as on screen · **11** MP4 or TIFF series.
+
 ### Keep for fast reopening
 
 Saves **MIP copies of what is on screen** on this computer, only when you press it, so that the files need not be read
@@ -244,6 +259,12 @@ dialog shows the RAM needed); optional scale bar; optionally each channel as its
 the µm pixel size). Channels, colours, contrast, tone, smoothing and clean are those on screen. Two differences remain:
 **follow ±** is not used, and without a lock low / high % are measured on the saved size. Lock the contrast (`a`) to save
 what you see. The file's description lists source, contrast, stitching method and display corrections.
+
+![Save PNG dialog with numbered options](images/guide_save_png.png)
+
+*Save PNG dialog of the brightfield field above.* **1** Z: selected plane, MIP of all Z or of a Z range · **2** size (full
+resolution or 1/2, 1/4, 1/8; RAM needed) · **3** scale bar, with or without µm text · **4** each channel also as its own grey
+image · **5** PNG or TIFF.
 
 **Whole overview:** in **All images** press `e`: one PNG of all tiles (512 / 1024 / 2048 px each), optionally one per
 channel, with a `.txt` and a `_tiles.csv`.
