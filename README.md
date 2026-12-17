@@ -11,14 +11,18 @@ VisiView versions or set-ups may carry other metadata entries.
 
 ## Install
 
-Download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/visitron-visiview-viewer.git`, then in
-the Anaconda Prompt, in that folder:
+Needs [Miniconda or Anaconda](https://www.anaconda.com/download/success) (Windows 10 / 11, no admin rights). Download the ZIP
+(green **Code** button) or `git clone https://github.com/mschrmschr/visitron-visiview-viewer.git`, then in the
+**Anaconda Prompt**, in that folder:
 
 ```
 conda env create -f environment.yml
+conda activate visiview-viewer
+python tests/test_synthetic.py
 ```
 
-Step by step, updating and removing: [install guide](docs/INSTALL.md).
+The last line checks the installation (ends with `synthetic test ok`). Step by step, with requirements, settings, the pip
+route without conda, updating, removing and problems: **[installation guide](docs/INSTALL.md)**.
 
 ## Start
 
