@@ -2,13 +2,40 @@
 
 [Back to the README](../README.md)
 
-Step by step for Windows. No admin rights needed. About 10-15 minutes the first time, most of it downloading.
+Two ways on Windows. Neither needs admin rights.
 
-**Contents:** [What you need](#what-you-need) · [1 Install Miniconda](#1-install-miniconda-once) ·
+- **[Windows program](#windows-program-no-python)**: unzip and start. Nothing to install. Best if you only want to use the viewer.
+- **With Python** (all sections below it): about 10-15 minutes the first time, most of it downloading. Works on any
+  system, updates with `git pull`, and you can change the code.
+
+**Contents:** [Windows program](#windows-program-no-python) · [What you need](#what-you-need) · [1 Install Miniconda](#1-install-miniconda-once) ·
 [2 Get the viewer](#2-get-the-viewer) · [3 Create the environment](#3-create-the-python-environment-once) ·
 [4 Check the installation](#4-check-the-installation) · [5 Start](#5-start) · [6 Settings](#6-optional-settings) ·
 [Without conda](#without-conda-python--pip) · [Other systems](#other-systems) · [Update](#update-to-a-newer-version) ·
 [Remove](#remove) · [Problems](#problems)
+
+## Windows program (no Python)
+
+1. On <https://github.com/mschrmschr/visitron-visiview-viewer/releases/latest> download
+   `visitron-visiview-viewer-windows-<version>.zip` (about 75 MB).
+2. Unzip it where you keep programs, e.g. `%USERPROFILE%\Programs\`. Do not start it from inside the zip.
+   Keep all files of the folder together.
+3. Double-click **`visitron-visiview-viewer.exe`**, or drag a zip or a data folder onto it. The first start takes 10-20 s.
+   Tip: right-click the `.exe` → **Send to** → **Desktop (create shortcut)**.
+
+"Windows protected your PC": the program is not signed with a paid certificate. Click **More info** → **Run anyway**.
+Company PCs may block unsigned programs entirely; then use the Python way below or ask your IT.
+
+Check the download (optional): each zip has a `.sha256.txt` next to it. In PowerShell,
+`Get-FileHash <zip> -Algorithm SHA256` must show the same number.
+
+Memory and data as for the Python way ([What you need](#what-you-need)); the program needs about 200 MB on disk instead of
+the Python environment. Settings ([section 6](#6-optional-settings)) work the same, except `VISIVIEW_PYTHON`.
+
+**Update:** download the new zip, delete the old folder, unzip the new one. **Remove:** delete the folder (and optionally
+`%LOCALAPPDATA%\visitron-visiview-viewer\`).
+
+Video export (MP4) works out of the box: ffmpeg is included (GPL v3, see `licenses\ffmpeg\` in the program folder).
 
 ## What you need
 
@@ -168,4 +195,6 @@ loses nothing.
 | `ModuleNotFoundError: No module named 'tkinter'` | pip route: install Python from python.org (with "tcl/tk and IDLE" ticked); Linux: `python3-tk` |
 | Videos are saved as TIFF, not MP4 | `imageio-ffmpeg` is missing: `pip install imageio-ffmpeg` in the activated environment |
 | Windows asks whether to run the `.bat` | it is a plain text file: right-click → Edit shows what it does |
+| Windows program: "Windows protected your PC" | **More info** → **Run anyway** (unsigned program); blocked on company PCs: use the Python way |
+| Windows program: nothing happens / error about missing files | unzip the whole folder first; do not move the `.exe` out of its folder |
 | Slow or "out of memory" on large scans | set `VISIVIEW_STORE_MB` lower, or `VISIVIEW_LITE=1` ([settings](USER_GUIDE.md#17-settings)) |
